@@ -37,7 +37,7 @@ export const projects = [
     "slug": "classmate",
     "website": "https://classmate.app",
     "description": "AI-powered writing feedback, for everyone. Designed and built as a solo-project, and helped students get into top schools including Harvard, Stanford, and Yale.",
-    "date": "Aug 2024 – May 2026",
+    "date": "Aug 2024 – Nov 2026",
     "images": [
       "/work/classmate/classmate_cover.webp",
       "/work/classmate/classmate_screenshot_1.webp",
@@ -46,6 +46,15 @@ export const projects = [
     "caseStudy": {
       "color": "#fff791",
       "selection": "#fff8b8",
+      "sections": [
+        { "id": "context", "number": "00", "label": "Context" },
+        { "id": "problem", "number": "01", "label": "Problem" },
+        { "id": "version-one", "number": "02", "label": "Version one" },
+        { "id": "listening", "number": "03", "label": "Listening" },
+        { "id": "redesign", "number": "04", "label": "Redesign" },
+        { "id": "building", "number": "05", "label": "Building" },
+        { "id": "reflections", "number": "06", "label": "Reflections" }
+      ],
       "role": "Founder",
       "team": "Just me",
       "skills": "Brand, Design, Development",

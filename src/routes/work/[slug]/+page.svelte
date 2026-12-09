@@ -3,6 +3,7 @@
   import Metatags from '$lib/components/Metatags.svelte';
   import Footer from '$lib/components/Footer.svelte';
   import MultiplyStudy from '$lib/components/MultiplyStudy.svelte';
+  import ClassmateStudy from '$lib/components/ClassmateStudy.svelte';
   import CaseStudyFigure from '$lib/components/CaseStudyFigure.svelte';
   import CaseStudyTimeline from '$lib/components/CaseStudyTimeline.svelte';
 
@@ -117,6 +118,8 @@
 
   {#if project.slug === 'multiply'}
     <MultiplyStudy />
+  {:else if project.slug === 'classmate'}
+    <ClassmateStudy />
   {:else}
   <section class="upcoming" aria-label="Full case study coming soon">
     <div class="reading-column blurred-preview" aria-hidden="true" inert>
